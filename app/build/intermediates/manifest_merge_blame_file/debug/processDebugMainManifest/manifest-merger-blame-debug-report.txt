@@ -1,0 +1,145 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.gongreen"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:2:5-67
+11-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:2:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:3:5-79
+12-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:3:22-76
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:4:5-65
+13-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:4:22-62
+14
+15    <uses-feature
+15-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:5:5-85
+16        android:name="android.hardware.camera"
+16-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:5:19-57
+17        android:required="false" />
+17-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:5:58-82
+18    <uses-feature
+18-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:6:5-95
+19        android:name="android.hardware.camera.autofocus"
+19-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:6:19-67
+20        android:required="false" />
+20-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:6:68-92
+21
+22    <permission
+22-->[androidx.core:core:1.13.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\7f87e47e7fedf8feb42de3601261aad7\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+23        android:name="com.example.gongreen.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.13.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\7f87e47e7fedf8feb42de3601261aad7\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.13.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\7f87e47e7fedf8feb42de3601261aad7\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.example.gongreen.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.13.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\7f87e47e7fedf8feb42de3601261aad7\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.13.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\7f87e47e7fedf8feb42de3601261aad7\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:8:5-72
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.13.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\7f87e47e7fedf8feb42de3601261aad7\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:label="GonGreen"
+32-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:8:18-42
+33        android:supportsRtl="true"
+33-->C:\Users\gonca\Desktop\GonGreen\app\src\main\AndroidManifest.xml:8:43-69
+34        android:testOnly="true" >
+35        <provider
+35-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+36            android:name="androidx.startup.InitializationProvider"
+36-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+37            android:authorities="com.example.gongreen.androidx-startup"
+37-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+38            android:exported="false" >
+38-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+39            <meta-data
+39-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+40                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+40-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+41                android:value="androidx.startup" />
+41-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5d3a44767cd37fac430d32dc668bba44\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+42            <meta-data
+42-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\gonca\.gradle\caches\8.11.1\transforms\9f38b9ac3e5574f35999797b97851f2a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+43                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+43-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\gonca\.gradle\caches\8.11.1\transforms\9f38b9ac3e5574f35999797b97851f2a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+44                android:value="androidx.startup" />
+44-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\gonca\.gradle\caches\8.11.1\transforms\9f38b9ac3e5574f35999797b97851f2a\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+45            <meta-data
+45-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+46                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+46-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+47                android:value="androidx.startup" />
+47-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+48        </provider>
+49
+50        <activity
+50-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\gonca\.gradle\caches\8.11.1\transforms\6657f31b7395a2a3aafcdcf6b3df4367\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+51            android:name="androidx.activity.ComponentActivity"
+51-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\gonca\.gradle\caches\8.11.1\transforms\6657f31b7395a2a3aafcdcf6b3df4367\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+52            android:exported="true" />
+52-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\gonca\.gradle\caches\8.11.1\transforms\6657f31b7395a2a3aafcdcf6b3df4367\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+53        <activity
+53-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\gonca\.gradle\caches\8.11.1\transforms\8eadec7464f59678c003badf63048338\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+54            android:name="androidx.compose.ui.tooling.PreviewActivity"
+54-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\gonca\.gradle\caches\8.11.1\transforms\8eadec7464f59678c003badf63048338\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+55            android:exported="true" />
+55-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\gonca\.gradle\caches\8.11.1\transforms\8eadec7464f59678c003badf63048338\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+56
+57        <service
+57-->[androidx.room:room-runtime:2.6.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5ec65f7104f227a7bd820fe4768fe456\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+58            android:name="androidx.room.MultiInstanceInvalidationService"
+58-->[androidx.room:room-runtime:2.6.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5ec65f7104f227a7bd820fe4768fe456\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+59            android:directBootAware="true"
+59-->[androidx.room:room-runtime:2.6.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5ec65f7104f227a7bd820fe4768fe456\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+60            android:exported="false" />
+60-->[androidx.room:room-runtime:2.6.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\5ec65f7104f227a7bd820fe4768fe456\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+61
+62        <receiver
+62-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+63            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+63-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+64            android:directBootAware="false"
+64-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+65            android:enabled="true"
+65-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+66            android:exported="true"
+66-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+67            android:permission="android.permission.DUMP" >
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+68            <intent-filter>
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+69                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+70            </intent-filter>
+71            <intent-filter>
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+72                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+73            </intent-filter>
+74            <intent-filter>
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+75                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+76            </intent-filter>
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+78                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\gonca\.gradle\caches\8.11.1\transforms\87f3c7cdf9dd12915ee74a5198c9d417\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+79            </intent-filter>
+80        </receiver>
+81    </application>
+82
+83</manifest>
