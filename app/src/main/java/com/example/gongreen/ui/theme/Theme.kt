@@ -13,7 +13,7 @@ private val ThemeForest = lightColorScheme(
     tertiary = copper,
     background = cornsilk,
     onBackground = black_forest,
-    surface = cornsilk,
+    surface = cornsilk1,
     onSurface = black_forest
 )
 
