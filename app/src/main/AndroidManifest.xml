@@ -12,7 +12,8 @@
         android:label="GonGreen"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:supportsRtl="true">
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GonGreen">
 
         <activity
             android:name=".MainActivity"
