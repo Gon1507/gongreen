@@ -41,7 +41,6 @@ class AuthRepositoryImpl @Inject constructor(private val auth: FirebaseAuth): Au
 
     override suspend fun resetPassword(
         email: String,
-        password: String
     ): Result<Unit> {
         return safeAuthCall {
             auth.sendPasswordResetEmail(email.trim()).await()
